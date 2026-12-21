@@ -27,8 +27,8 @@ export default function Navbar() {
 
         <ul className={styles.links}>
           <li>
-            <a href="#writing-guides" className={styles.navLink}>
-              Writing &amp; Guides
+            <a href="#technical-blogs" className={styles.navLink}>
+              Technical Blogs
             </a>
           </li>
           {socialLinks.map((s) => (

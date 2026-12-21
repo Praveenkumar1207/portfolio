@@ -1,6 +1,6 @@
 export const technicalWriting = {
-  title: 'Writing & Guides',
-  id: 'writing-guides',
+  title: 'Technical Blogs',
+  id: 'technical-blogs',
   subtitle:
     'Articles and interactive guides where I break down JavaScript and AI concepts in my own words.',
   subsections: [

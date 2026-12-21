@@ -24,6 +24,8 @@
   /* Accent */
   --color-accent-primary:   #b91c1c;
   --color-accent-hover:     #991b1b;
+  --color-accent-tint:      #fef2f2;
+  --color-accent-border:    #fecaca;
 
   /* Status */
   --color-status-success:   #15803d;
