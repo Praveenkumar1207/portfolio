@@ -1,0 +1,41 @@
+/* ============================================================
+   Centralized Color Palette
+   All color tokens for the application live in this file.
+   ============================================================ */
+
+:root {
+  /* Backgrounds & Surfaces */
+  --color-bg-primary:       #ffffff;
+  --color-bg-surface:       #ffffff;
+  --color-bg-surface-alpha: rgba(255, 255, 255, 0.85);
+  --color-bg-tag:           #f5f5f5;
+  --color-glass-bg:         rgba(255, 255, 255, 0.72);
+  --color-glass-border:     rgba(229, 229, 229, 0.85);
+  --color-ambient-wash:     radial-gradient(circle at 15% 10%, rgba(185, 28, 28, 0.03), transparent 45%),
+                            radial-gradient(circle at 85% 30%, rgba(23, 23, 23, 0.025), transparent 45%);
+
+  /* Text */
+  --color-text-primary:     #171717;
+  --color-text-secondary:   #404040;
+  --color-text-muted:       #525252;
+  --color-text-placeholder: #a8a29e;
+  --color-text-on-accent:   #ffffff;
+
+  /* Accent */
+  --color-accent-primary:   #b91c1c;
+  --color-accent-hover:     #991b1b;
+
+  /* Status */
+  --color-status-success:   #15803d;
+  --color-status-bg:        #f0fdf4;
+  --color-status-border:    #bbf7d0;
+  --color-status-error:     #b91c1c;
+
+  /* Borders & Shadows */
+  --color-border-primary:   #e5e5e5;
+  --color-border-input:     #d4d4d4;
+  --color-border-strong:    #a3a3a3;
+  --shadow-card:            0 4px 20px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-card-hover:      0 8px 28px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 1);
+  --shadow-nav:             0 1px 2px rgba(0, 0, 0, 0.04);
+}
