@@ -1,0 +1,76 @@
+.education {}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  position: relative;
+  padding: 0 0 36px 28px;
+  border-left: 1px solid var(--color-border-primary);
+  margin-left: 5px;
+}
+
+.item:last-child {
+  padding-bottom: 0;
+}
+
+.item::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 6px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-border-strong);
+  border: 2px solid var(--color-bg-primary);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.degree {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 4px;
+}
+
+.school {
+  font-size: 15px;
+  color: var(--color-text-secondary);
+}
+
+.meta {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.period {
+  display: block;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-bottom: 2px;
+}
+
+.score {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+  }
+  .meta {
+    text-align: left;
+  }
+}
