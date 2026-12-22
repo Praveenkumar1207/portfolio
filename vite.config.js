@@ -48,5 +48,8 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
   return {
     plugins: [react(), devContactApiPlugin(env)],
+    server: {
+      allowedHosts: ['nonfiguratively-cinerary-peg.ngrok-free.dev', '.ngrok-free.dev'],
+    },
   }
 })
