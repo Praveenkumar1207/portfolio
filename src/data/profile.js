@@ -6,9 +6,9 @@ export const profile = {
   location: 'Kakinada, India',
   intro:
     "I'm a developer who enjoys turning complicated problems into simple, reliable software, and I'm always curious about how things work underneath.",
-  resumeUrl: 'https://drive.google.com/file/d/15a5VEilmpibSKTSl1L5dziVDLl6xAaAC/view?usp=drive_link',
+  resumeUrl: 'https://drive.google.com/file/d/1quQdHMoJ7L__NpI7S4V71SpP1oL3ZZOu/view?usp=sharing',
   resumeDownloadUrl:
-    'https://drive.google.com/uc?export=download&id=15a5VEilmpibSKTSl1L5dziVDLl6xAaAC',
+    'https://drive.google.com/uc?export=download&id=1quQdHMoJ7L__NpI7S4V71SpP1oL3ZZOu',
 }
 
 export const socialLinks = [
