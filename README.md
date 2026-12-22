@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-If you are using the Brevo contact form endpoint locally, copy `.env.example` to `.env.local` and configure `BREVO_API_KEY`, `BREVO_SENDER_EMAIL`, `BREVO_SENDER_NAME`, and `CONTACT_RECIPIENT_EMAIL`.
+If you are using the Brevo contact form endpoint locally, copy `.env.example` to `.env.local` and configure `BREVO_API_KEY`, `BREVO_SENDER_EMAIL`, and `BREVO_SENDER_NAME` (it sends a self-email to `BREVO_SENDER_EMAIL` with the form details).
 
 ## Build & Deploy
 
