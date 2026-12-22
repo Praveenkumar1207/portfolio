@@ -3,7 +3,7 @@ export const profile = {
   initials: 'PK',
   status: 'Open to full-time roles',
   title: 'Programmer Analyst Trainee | Aspiring Software Developer',
-  location: 'Chennai, India',
+  location: 'Kakinada, India',
   intro:
     "I'm a developer who enjoys turning complicated problems into simple, reliable software, and I'm always curious about how things work underneath.",
   resumeUrl: 'https://drive.google.com/file/d/15a5VEilmpibSKTSl1L5dziVDLl6xAaAC/view?usp=drive_link',
