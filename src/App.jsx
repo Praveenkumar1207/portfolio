@@ -1,6 +1,5 @@
 import Navbar from './layouts/Navbar'
 import Footer from './layouts/Footer'
-import ScrollReveal from './components/common/ScrollReveal'
 import HeroSection from './features/portfolio/HeroSection'
 import AboutSection from './features/portfolio/AboutSection'
 import HowIWorkSection from './features/portfolio/HowIWorkSection'
@@ -22,36 +21,16 @@ export default function App() {
       <Navbar />
       <main id="main-content" tabIndex={-1}>
         <HeroSection />
-        <ScrollReveal direction="left">
-          <AboutSection />
-        </ScrollReveal>
-        <ScrollReveal direction="right">
-          <HowIWorkSection />
-        </ScrollReveal>
-        <ScrollReveal direction="left">
-          <ProjectsSection />
-        </ScrollReveal>
-        <ScrollReveal direction="right">
-          <TechnicalWritingSection />
-        </ScrollReveal>
-        <ScrollReveal direction="left">
-          <ExperienceSection />
-        </ScrollReveal>
-        <ScrollReveal direction="right">
-          <SkillsSection />
-        </ScrollReveal>
-        <ScrollReveal direction="left">
-          <CodingProfilesSection />
-        </ScrollReveal>
-        <ScrollReveal direction="right">
-          <CertificationsSection />
-        </ScrollReveal>
-        <ScrollReveal direction="left">
-          <EducationSection />
-        </ScrollReveal>
-        <ScrollReveal direction="right">
-          <ContactSection />
-        </ScrollReveal>
+        <AboutSection />
+        <HowIWorkSection />
+        <ProjectsSection />
+        <TechnicalWritingSection />
+        <ExperienceSection />
+        <SkillsSection />
+        <CodingProfilesSection />
+        <CertificationsSection />
+        <EducationSection />
+        <ContactSection />
       </main>
       <Footer />
     </>
